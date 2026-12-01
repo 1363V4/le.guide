@@ -53,3 +53,7 @@ layout: post
 - de gaulle 2, a-
 - rose, s
 - les roches rouges, s+
+- les misérables, c+
+- minotaure, b
+- digger, s+
+- il faut brûler maman, a-
