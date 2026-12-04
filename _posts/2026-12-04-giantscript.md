@@ -1,0 +1,40 @@
+---
+title: giantscript
+layout: post
+---
+
+l'autre jour je me suis dit un truc.
+
+on peut identifier un accord musical par son rôle dans la gamme
+(de 1 à 7, ou plutôt de I à vii),
+gamme qu'on peut identifier par une fondamentale
+(une des 12 notes)
+et un mode (y'en a 7).
+
+et v'là t'y pas que 12 + 7 + 7 ça fait toupile 26.
+soit toupile comme les lettres de l'alphabet.
+
+en gros,
+c'est un
+**mapping de une lettre vers un accord**.
+
+mais c'est un mapping un peu sympa,
+parce que c'est coloré, y'a plein de modes
+et les lettres donnent pas toujours le même accord à chaque fois
+(parce que la fondamentale ou le mode peut décaler).
+
+dans le but de rendre ça le plus musical / le moins moche possible,
+l'astuce va être dans le fait de mapper les lettres en fonction de leur fréquence dans la langue :
+
+- un "a" ou un "e" peut être "majeur", ou bien "jouer l'accord I"
+- à l'inverse, pour pas entendre trop de locrien, on va mapper ça à un "k" ou un "w"
+
+voilà. j'appelle ça giantscript en référence à coltrane,
+je demande à claude de coder tout ça parce que j'ai pas le temps,
+et vous pouvez même essayer :
+
+[giantscript démo](https://1363v4.github.io/giantscript/)
+
+j'ai mis le code
+[dans le repo](https://github.com/1363V4/giantscript)
+si ça vous intéresse.
