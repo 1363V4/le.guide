@@ -38,3 +38,51 @@ et vous pouvez même essayer :
 j'ai mis le code
 [dans le repo](https://github.com/1363V4/giantscript)
 si ça vous intéresse.
+
+pour la bonne bouche, le mapping suggéré par claude:
+
+```python
+notes = {
+    "c": "C",
+    "u": "C#",
+    "d": "D",
+    "q": "D#",
+    "o": "E",
+    "f": "F",
+    "l": "F#",
+    "g": "G",
+    "b": "G#",
+    "m": "A",
+    "v": "A#",
+    "p": "B",
+}
+modes = {
+    "t": "ionian",
+    "r": "aeolian",
+    "h": "mixolydian",
+    "j": "dorian",
+    "w": "lydian",
+    "k": "phrygian",
+    "x": "locrian",
+}
+degrees = {
+    "e": 1,
+    "a": 5,
+    "s": 4,
+    "i": 6,
+    "n": 2,
+    "y": 3,
+    "z": 7
+}
+```
+
+c'est pas forcément terrible...
+trop de hate sur les modes,
+j'ai pas l'impression que les notes soient rangés sur le cercle des quintes,
+et trop de hate sur les degrés aussi.
+
+pour une v2, faudrait choisir la note de départ au hasard,
+ensuite faire le mapping notes sur cercle des quintes
+(parce que ce con, je lui dis fais les lettres équiprobables,
+mais ça fait pas de sens en vrai),
+et finir avec modes et degrés.
