@@ -3,8 +3,19 @@ title: giantscript
 layout: post
 ---
 
-l'autre jour je me suis dit un truc.
+peut-être voulez-vous transformer du texte en musique.
 
+comme il y a 12 notes, 12 lettres suffisent.
+
+mais si vous voulez des accords ?
+mettons les accords majeurs, mineurs et diminués de chacune des notes,
+vous obtenez 12 x 3 = 36 accords possibles,
+et ça rentre plus.
+
+mais on peut ruser,
+en imaginant un système de **coordonnées**.
+
+ce système est le suivant :
 on peut identifier un accord musical par son rôle dans la gamme
 (de 1 à 7, ou plutôt de I à vii),
 gamme qu'on peut identifier par une fondamentale
@@ -16,12 +27,15 @@ soit toupile comme les lettres de l'alphabet.
 
 en gros,
 c'est un
-**mapping de une lettre vers un accord**.
-
+**mapping de une lettre vers un accord**,
 mais c'est un mapping un peu sympa,
 parce que c'est coloré, y'a plein de modes
 et les lettres donnent pas toujours le même accord à chaque fois
 (parce que la fondamentale ou le mode peut décaler).
+
+voilà. j'appelle ça giantscript en référence à coltrane.
+
+---
 
 dans le but de rendre ça le plus musical / le moins moche possible,
 l'astuce va être dans le fait de mapper les lettres en fonction de leur fréquence dans la langue :
@@ -29,7 +43,6 @@ l'astuce va être dans le fait de mapper les lettres en fonction de leur fréque
 - un "a" ou un "e" peut être "majeur", ou bien "jouer l'accord I"
 - à l'inverse, pour pas entendre trop de locrien, on va mapper ça à un "k" ou un "w"
 
-voilà. j'appelle ça giantscript en référence à coltrane,
 je demande à claude de coder tout ça parce que j'ai pas le temps,
 et vous pouvez même essayer :
 
@@ -38,6 +51,8 @@ et vous pouvez même essayer :
 j'ai mis le code
 [dans le repo](https://github.com/1363V4/giantscript)
 si ça vous intéresse.
+
+---
 
 pour la bonne bouche, le mapping suggéré par claude:
 
